@@ -1,0 +1,14 @@
+langchain
+langchain-classic
+langchain-openai
+langchain-community
+langchain-tavily
+langchainhub
+tavily-python
+yfinance
+streamlit
+python-dotenv
+
+# LLM providers (install the one you use in .env)
+langchain-google-genai   # for Gemini (LLM_PROVIDER=gemini)
+# langchain-ollama          # for Ollama (also install Ollama from https://ollama.ai)
