@@ -79,6 +79,9 @@ patterns/01-react/
 ├── app_ui.py         # Streamlit styling only — skip when learning ReAct
 ├── requirements.txt
 ├── .env.example      # copy to .env and add your keys
+├── assets/
+│   ├── streamlit-ui.png
+│   └── streamlit-trace.png
 └── README.md
 ```
 
@@ -190,6 +193,17 @@ streamlit run app.py
 ```
 
 Opens **http://localhost:8501** with a live ReAct trace and final answer.
+
+
+### Streamlit UI
+
+![Stock Research Agent — ask a question and run the agent](./assets/streamlit-ui.png)
+
+### Live ReAct trace
+
+After you click **Run Agent**, you see each loop: Question → Thought → Action → Observation → Final Answer.
+
+![ReAct cycle — live trace for a GOOGL query](./assets/streamlit-trace.png)
 
 ---
 
